@@ -1,4 +1,3 @@
-# Requirements
 This document lists some of the main features of this product.
 
 ## Feature table
