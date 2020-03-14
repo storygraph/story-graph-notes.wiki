@@ -1,4 +1,3 @@
-## Guidelines for teamwork
 New convention. Use:
 - 💡 for in progress
 - ✅ for done
