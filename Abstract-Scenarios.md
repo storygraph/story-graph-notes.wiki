@@ -1,6 +1,7 @@
 | Event ops scenarios |
 | ------------- |
-| Given that I’m into GEM I don't have events in my story When I try to create one Then I'm prompted to create an initial event|
+|Given that I’m into GEM I don't have events in my story When I try to create one Then I'm prompted to create an initial event|
+|Given that I'm into GEM and creating an initial event When I create a new weenie Then a new one is created (Weenies should be created only in the initial event)|
 |Given that I’m into GEM and onto event N When I click on add new event Then new event is added after event N|
 |Given that I’m into GEM and onto event N When I edit this event and update it Then event N is updated in the timeline|
 |Given that I’m into GEM and onto event N When I click on delete this event Then event N is deleted|
@@ -13,7 +14,7 @@
 | Delta scenarios |
 | ------------- |
 |Given I'm in GEM and on event N When I select event N That I can see delta stack of event N|
-|Given I'm in GEM and on event N When I CRUD a property of a weenie X Then change will be inserted into the delta|
+|Given I'm in GEM and on event N When I RU a property of a weenie X Then change will be inserted into the delta|
 |Given I’m in GEM and on event N When I revert a property of a weenie X Then change will be removed from the delta|
 |Given I'm in GEM and on event N When I CRUD a property of a relation between weenie X and weenie Y Then change will be inserted into the delta|
 |Given I'm in GEM and on event N When I revert a property of a relation between weenie X and weenie Y Then change will be removed from the delta|
