@@ -13,3 +13,4 @@ New convention. Use:
 - Run regression tests before merging PRs
 - Enforce gofmt and golint as Github actions
 - Embrace TDD (BDD?) with high test coverage (>= 90%)
+- Use git duet
