@@ -1,7 +1,6 @@
 | Event ops scenarios |
 | ------------- |
 |Given that I’m into GEM I don't have events in my story When I try to create one Then I'm prompted to create an initial event|
-|Given that I'm into GEM and creating an initial event When I create a new weenie Then a new one is created (Weenies should be created only in the initial event)|
 |Given that I’m into GEM and onto event N When I click on add new event Then new event is added after event N|
 |Given that I’m into GEM and onto event N When I edit this event and update it Then event N is updated in the timeline|
 |Given that I’m into GEM and onto event N When I click on delete this event Then event N is deleted|
@@ -25,8 +24,10 @@
 
 | Weenie scenarios |
 | ------------- |
-|Given that I’m into GEM, on event N, on Weenie K When click on group attaching/detaching field Then then I can see available groups and assign a value when attaching one|
+|Given that I'm into GEM When I create/delete a new weenie Then a new one is created/deleted|
+|Given that I’m into GEM, on event N, on Weenie K When click on group attaching/detaching field Then I can see available groups and assign a value when attaching one|
 |Given that I’m into GEM, on event N, on Weenie K When I attach/detach a group with value X Then group with value X is attached/detached from weenie K|
+
 
 | Relation scenarios |
 | ------------- |
@@ -52,3 +53,5 @@
 
 ### Misc
 Initial events concept a lot of questions about the story to help us prepare the view (set locations, set names/winnies, set possible relationships, other stuff...)
+
+Think about the protagonist and location groups
